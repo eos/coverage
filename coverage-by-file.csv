@@ -101,6 +101,7 @@ cpp,eos/form-factors/vec-lcdas.cc,9,14,64.29
 cpp,eos/form-factors/zero-recoil-sum-rule.cc,0,96,0.00
 cpp,eos/maths/angular-integrals.cc,58,63,92.06
 cpp,eos/maths/cauchy-transform.cc,117,126,92.86
+cpp,eos/maths/chew-mandelstam.cc,142,145,97.93
 cpp,eos/maths/derivative.cc,14,14,100.00
 cpp,eos/maths/dft-container-impl.hh,132,148,89.19
 cpp,eos/maths/dft-container.hh,11,11,100.00
@@ -237,9 +238,9 @@ cpp,eos/reference.hh,9,10,90.00
 cpp,eos/s-decays/k-to-l-nu.cc,38,40,95.00
 cpp,eos/s-decays/k-to-pi-l-nu.cc,74,190,38.95
 cpp,eos/s-decays/observables.cc,30,30,100.00
-cpp,eos/scattering/ee-to-ccbar.cc,163,260,62.69
-cpp,eos/scattering/ee-to-ccbar.hh,59,63,93.65
-cpp,eos/scattering/observables.cc,102,102,100.00
+cpp,eos/scattering/ee-to-ccbar.cc,356,571,62.35
+cpp,eos/scattering/ee-to-ccbar.hh,17,17,100.00
+cpp,eos/scattering/observables.cc,312,312,100.00
 cpp,eos/scattering/parametric-gmkprdey2011.cc,159,189,84.13
 cpp,eos/scattering/parametric-hkvt2025.cc,86,139,61.87
 cpp,eos/scattering/parametric-hkvt2025.hh,13,13,100.00
@@ -266,8 +267,8 @@ cpp,eos/utils/concrete-signal-pdf.cc,59,66,89.39
 cpp,eos/utils/concrete-signal-pdf.hh,13,13,100.00
 cpp,eos/utils/concrete_observable.hh,66,68,97.06
 cpp,eos/utils/condition_variable.cc,17,17,100.00
-cpp,eos/utils/destringify.cc,0,3,0.00
-cpp,eos/utils/destringify.hh,45,58,77.59
+cpp,eos/utils/destringify.cc,3,3,100.00
+cpp,eos/utils/destringify.hh,56,69,81.16
 cpp,eos/utils/detector-level-pdf.cc,489,508,96.26
 cpp,eos/utils/detector-level-pdf.hh,20,20,100.00
 cpp,eos/utils/diagnostics.cc,13,13,100.00
@@ -295,9 +296,9 @@ cpp,eos/utils/instantiation_policy.hh,2,2,100.00
 cpp,eos/utils/intermediate-result.hh,1,1,100.00
 cpp,eos/utils/join.hh,9,9,100.00
 cpp,eos/utils/kinematic.cc,184,210,87.62
-cpp,eos/utils/kinematic.hh,4,4,100.00
+cpp,eos/utils/kinematic.hh,6,6,100.00
 cpp,eos/utils/kmatrix-impl.hh,112,130,86.15
-cpp,eos/utils/kmatrix.cc,5,9,55.56
+cpp,eos/utils/kmatrix.cc,6,9,66.67
 cpp,eos/utils/kmatrix.hh,15,18,83.33
 cpp,eos/utils/lock.cc,7,16,43.75
 cpp,eos/utils/log.cc,101,123,82.11
@@ -313,7 +314,7 @@ cpp,eos/utils/observable_set.cc,29,34,85.29
 cpp,eos/utils/observable_stub.cc,26,26,100.00
 cpp,eos/utils/options-impl.hh,36,46,78.26
 cpp,eos/utils/options.cc,188,237,79.32
-cpp,eos/utils/options.hh,1,2,50.00
+cpp,eos/utils/options.hh,18,18,100.00
 cpp,eos/utils/parameters.cc,482,543,88.77
 cpp,eos/utils/parameters.hh,18,18,100.00
 cpp,eos/utils/private_implementation_pattern-impl.hh,4,4,100.00
@@ -322,7 +323,7 @@ cpp,eos/utils/qualified-name-parts.hh,40,40,100.00
 cpp,eos/utils/qualified-name.cc,98,103,95.15
 cpp,eos/utils/qualified-name.hh,24,25,96.00
 cpp,eos/utils/quantum-numbers.cc,34,34,100.00
-cpp,eos/utils/quantum-numbers.hh,22,22,100.00
+cpp,eos/utils/quantum-numbers.hh,28,28,100.00
 cpp,eos/utils/reference-name.cc,64,68,94.12
 cpp,eos/utils/reference-name.hh,28,28,100.00
 cpp,eos/utils/rge-impl.hh,267,267,100.00
@@ -333,7 +334,7 @@ cpp,eos/utils/thread.cc,24,38,63.16
 cpp,eos/utils/thread_pool.cc,84,95,88.42
 cpp,eos/utils/ticket.cc,17,34,50.00
 cpp,eos/utils/tuple-maker.hh,13,13,100.00
-cpp,eos/utils/units.cc,39,53,73.58
+cpp,eos/utils/units.cc,41,56,73.21
 cpp,eos/utils/units.hh,3,3,100.00
 cpp,eos/utils/verify.cc,9,9,100.00
 cpp,eos/utils/verify.hh,15,15,100.00
@@ -401,7 +402,7 @@ python,python/eos/signal_pdf.py,133,136,97.79
 python,python/eos/tasks/__init__.py,9,9,100.00
 python,python/eos/tasks/_framework.py,221,232,95.26
 python,python/eos/tasks/comparison.py,138,142,97.18
-python,python/eos/tasks/inference.py,122,134,91.04
+python,python/eos/tasks/inference.py,120,134,89.55
 python,python/eos/tasks/output.py,65,77,84.42
 python,python/eos/tasks/pmc.py,45,65,69.23
 python,python/eos/tasks/predictions.py,119,169,70.41
